@@ -42,7 +42,7 @@ div(class: 'navbar navbar-inverse navbar-fixed-top', role: 'navigation') {
                     ul(class: 'dropdown-menu') {
                         li {
                             div(class: 'row', style: 'width: 20em') {
-                                def tags = alltags.collect().toSorted()
+                                def tags = alltags.collect().toSorted().findAll()
                                 def half = (tags.size() / 2 + 1) as Integer
                                 div(class: 'col-xs-6') {
                                     ul(class: 'list-unstyled') {
